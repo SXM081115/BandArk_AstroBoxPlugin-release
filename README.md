@@ -1,5 +1,9 @@
 # BandArk_AstroBoxPlugin · 发布产物
 
+## 1.1.4（2026-12-09）
+
+修复冷启动下发在第 0 片停滞、快速回执造成进度回退的问题；准备等待位于首次握手之前，超时或落盘失败会明确结束，允许重新下发。请同步更新手环端：环上方舟 4.0.2。
+
 **环上方舟配置器** —— AstroBox V2 插件（Rust → `wasm32-wasip2`）的**构建产物仓库**。
 本仓库只放上架用的产物，**源码不在公开**（私有源码仓库：`SXM081115/BandArk_AstroBoxPlugin`）。
 
@@ -39,7 +43,7 @@ https://raw.githubusercontent.com/SXM081115/BandArk_AstroBoxPlugin-release/refs/
 | 项 | 值 |
 |---|---|
 | 名称 | 环上方舟配置器 |
-| 版本 | 1.0.0 |
+| 版本 | 1.1.4 |
 | API Level / WASI | 3 / 2 |
 | 权限 | `network` · `device` · `interconnect` · `register_interconnect_recv` · `thirdpartyapp` |
 | 功能 | 从 PRTS 抓取干员立绘与资料 → 打包成资源包 → 下发给手环端（含高清立绘 1024 档） |
