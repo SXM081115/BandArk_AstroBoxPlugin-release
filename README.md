@@ -1,5 +1,9 @@
 # BandArk_AstroBoxPlugin · 发布产物
 
+## 1.1.5（2026-12-10）
+
+更新设备适配：小米手环 9 / 10 / 11 标准机型禁用立绘下发，Pro 机型保留立绘支持。使用 Rust 1.90.0 构建，保持 WASI 0.2.3 / HTTP 0.2.2 接口兼容。
+
 ## 1.1.4（2026-12-09）
 
 修复冷启动下发在第 0 片停滞、快速回执造成进度回退的问题；准备等待位于首次握手之前，超时或落盘失败会明确结束，允许重新下发。请同步更新手环端：环上方舟 4.0.2。
@@ -13,7 +17,7 @@
 |---|---|
 | `index.txt` | 只有一行 `dist` —— 官方聚合 Action 按它找产物目录 |
 | `dist/manifest.json` | 插件清单：`name` / `version` / `entry` / `icon` / `api_level` / `permissions` |
-| `dist/arknightspoor_art_plugin.wasm` | `entry` 指向的产物（3.2 MB，release，不带调试 tab） |
+| `dist/arknightspoor_art_plugin.wasm` | `entry` 指向的产物（3.49 MB，release，不带调试 tab） |
 | `dist/icon.png` | `icon` 指向的图标（342 KB） |
 | `dist/环上方舟配置器.abp` | 本地导入用的打包件，非必需 |
 
@@ -43,7 +47,7 @@ https://raw.githubusercontent.com/SXM081115/BandArk_AstroBoxPlugin-release/refs/
 | 项 | 值 |
 |---|---|
 | 名称 | 环上方舟配置器 |
-| 版本 | 1.1.4 |
+| 版本 | 1.1.5 |
 | API Level / WASI | 3 / 2 |
 | 权限 | `network` · `device` · `interconnect` · `register_interconnect_recv` · `thirdpartyapp` |
 | 功能 | 从 PRTS 抓取干员立绘与资料 → 打包成资源包 → 下发给手环端（含高清立绘 1024 档） |
