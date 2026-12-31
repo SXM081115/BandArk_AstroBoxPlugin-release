@@ -1,21 +1,27 @@
 {
-    "name": "环上方舟配置器",
-    "icon": "icon.png",
-    "version": "1.1.5",
-    "description": "环上方舟资源包管理",
-    "author": "SXM",
-    "website": "https://github.com/SXM081115",
-    "entry": "arknightspoor_art_plugin.wasm",
-    "wasi_version": 2,
-    "api_level": 3,
-    "permissions": [
-        "network",
-        "device",
-        "interconnect",
-        "register_interconnect_recv",
-        "thirdpartyapp",
-        "timer",
-        "clipboard.write"
-    ],
-    "additional_files": []
+  "id": "io.github.sxm081115.arknightspoor-art-plugin",
+  "name": "环上方舟配置器",
+  "storage_dirs": true,
+  "icon": "icon.png",
+  "version": "1.2.3",
+  "description": "管理环上方舟卡池、干员立绘与档案，支持资源包分享和手环同步。",
+  "author": "SXM",
+  "website": "https://github.com/SXM081115",
+  "entry": "arknightspoor_art_plugin.wasm",
+  "wasi_version": 2,
+  "api_level": 5,
+  "permissions": [
+    "network",
+    "device",
+    "interconnect",
+    "register_interconnect_recv",
+    "thirdpartyapp",
+    "timer",
+    "clipboard.write"
+  ],
+  "additional_files": [
+    "web/index.html"
+  ],
+  "runtime": "component",
+  "web_entry": "web/index.html"
 }
